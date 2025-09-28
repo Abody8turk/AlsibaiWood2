@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alsibai Wood — الرئيسية</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Alsibai Wood">
+        <div class="mark">AW</div>
+        <div class="brand">
+          <div class="title">ALSIBAI WOOD</div>
+          <div class="subtitle">السباعي للموبيليا</div>
+        </div>
+      </a>
+
+      <button class="menu-toggle" aria-label="فتح وإغلاق القائمة" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="kitchens.html">مطابخ</a>
+        <a href="bathroom_closets.html">خزائن حمامات</a>
+        <a href="metal_doors.html">أبواب صاج</a>
+        <a href="wood_doors.html">أبواب خشبية</a>
+        <a href="#contact" class="btn btn-primary">تواصل معنا</a>
+      </nav>
+    </div>
+
+    <!-- Drawer for mobile -->
+    <nav class="menu-drawer" aria-label="القائمة الجانبية للجوال">
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="kitchens.html">مطابخ</a>
+      <a href="bathroom_closets.html">خزائن حمامات</a>
+      <a href="metal_doors.html">أبواب صاج</a>
+      <a href="wood_doors.html">أبواب خشبية</a>
+      <a href="#contact" class="btn btn-primary">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <h1>حِرَفية خشب تُشبه ذوقك</h1>
+        <p>مطابخ، خزائن حمامات، وأبواب خشبية ومعدنية بجودة عالية وتفاصيل فاخرة.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="kitchens.html">تصفّح المطابخ</a>
+          <a class="btn" href="#catalog">كتالوج المنتجات</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories grid -->
+  <section id="catalog" class="section">
+    <div class="container">
+      <h2 class="section-title">تشكيلاتنا</h2>
+      <div class="grid cards-3">
+        <a class="card" href="kitchens.html">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80&auto=format&fit=crop" alt="مطابخ خشبية فاخرة" />
+          <div class="card-body">
+            <h3>مطابخ</h3>
+            <p>تصاميم عصرية وكلاسيكية تناسب المساحات كافة.</p>
+          </div>
+        </a>
+
+        <a class="card" href="bathroom_closets.html">
+          <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=1200&q=80&auto=format&fit=crop" alt="خزائن حمامات" />
+          <div class="card-body">
+            <h3>خزائن حمامات</h3>
+            <p>مواد مقاومة للرطوبة مع لمسات عملية أنيقة.</p>
+          </div>
+        </a>
+
+        <a class="card" href="wood_doors.html">
+          <img src="https://images.unsplash.com/photo-1560184897-ae75f418493e?w=1200&q=80&auto=format&fit=crop" alt="أبواب خشبية" />
+          <div class="card-body">
+            <h3>أبواب خشبية</h3>
+            <p>خشب طبيعي ومعالجات تمنحك ثباتاً وجمالاً.</p>
+          </div>
+        </a>
+
+        <a class="card" href="metal_doors.html">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1200&q=80&auto=format&fit=crop" alt="أبواب صاج" />
+          <div class="card-body">
+            <h3>أبواب صاج</h3>
+            <p>أمان ومتانة مع تشطيبات عصرية.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section alt">
+    <div class="container about">
+      <div>
+        <h2 class="section-title">عن Alsibai Wood</h2>
+        <p>نصنع الموبيليا والأبواب بعناية يدوية، نختار أفضل الأخشاب والمواد لنضمن جودة تدوم سنوات. فريقنا يرافقك من التصميم حتى التركيب.</p>
+        <ul class="ticks">
+          <li>تصاميم مخصصة حسب المساحة</li>
+          <li>ضمان على الخامات والتشطيب</li>
+          <li>خدمة قياس وتركيب احترافية</li>
+        </ul>
+      </div>
+      <img class="about-img" src="https://images.unsplash.com/photo-1531835551805-16d864c8d5c3?w=1200&q=80&auto=format&fit=crop" alt="ورشة نجارة" />
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">تواصل معنا</h2>
+      <form class="contact-form" onsubmit="return false;">
+        <div class="row">
+          <input type="text" placeholder="الاسم الكامل" required />
+          <input type="tel" placeholder="رقم الهاتف" required />
+        </div>
+        <input type="email" class="w-100" placeholder="البريد الإلكتروني (اختياري)" />
+        <textarea rows="5" class="w-100" placeholder="أخبرنا بما تريد تصميمه" required></textarea>
+        <button class="btn btn-primary" type="submit">إرسال الطلب</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="y"></span> Alsibai Wood — جميع الحقوق محفوظة</div>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="kitchens.html">مطابخ</a>
+        <a href="bathroom_closets.html">خزائن حمامات</a>
+        <a href="metal_doors.html">أبواب صاج</a>
+        <a href="wood_doors.html">أبواب خشبية</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
